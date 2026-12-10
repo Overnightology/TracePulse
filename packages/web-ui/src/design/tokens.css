@@ -1,0 +1,158 @@
+/* Role-named tokens. The light theme is the default; [data-theme="dark"] on <html> redefines the
+   colours. The light set also applies under [data-theme="light"], so an exported figure drawn
+   inside such an element keeps the light colours while the app is dark.
+   Colours used in canvas/SVG are mirrored in palette.ts (kept in sync by tests). */
+:root,
+[data-theme="light"] {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --mark-from: #6366f1;
+  --mark-to: #4338ca;
+
+  /* The masthead logo's stage, white here and dark in the dark theme; the canvas colours are
+     in palette.ts STAGE_LIGHT and STAGE */
+  --stage-bg: #ffffff;
+  --stage-text: #111827;
+  --stage-muted: #4b5563;
+  --stage-accent: #4f46e5;
+
+  /* Glass: translucent surfaces over a soft wash of the accent, with hairline edges */
+  --wash: radial-gradient(1200px 600px at 10% -10%, rgba(99, 102, 241, 0.10), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(22, 163, 74, 0.06), transparent 60%),
+    radial-gradient(1000px 700px at 50% 110%, rgba(37, 99, 235, 0.06), transparent 60%);
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-strong: rgba(255, 255, 255, 0.82);
+  --glass-edge: rgba(15, 23, 42, 0.08);
+  --glass-hi: rgba(255, 255, 255, 0.9);
+  --glass-blur: saturate(180%) blur(20px);
+  --shadow-soft: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 28px rgba(15, 23, 42, 0.06);
+
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-sunken: #f1f5f9;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+  --border-subtle: #f3f4f6;
+
+  --text: #111827;
+  --text-2: #4b5563;
+  --text-3: #6b7280;
+
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-soft: #eef2ff;
+
+  --ink: #0f172a;
+  --ink-hover: #1e293b;
+  --on-ink: #ffffff;
+  /* What a base's letter is mixed with in the allele table: dark on light, light on dark */
+  --nt-ink: #000000;
+
+  --ok: #166534;
+  --ok-soft: #dcfce7;
+  --warn: #92400e;
+  --warn-soft: #fef3c7;
+  --bad: #991b1b;
+  --bad-soft: #fee2e2;
+
+  --heart: #e11d48;
+
+  --tooltip-bg: #111827;
+  --tooltip-text: #f9fafb;
+
+  --nt-a: #16a34a;
+  --nt-c: #2563eb;
+  --nt-g: #d97706;
+  --nt-t: #dc2626;
+  --nt-n: #9ca3af;
+  --nt-gap: #374151;
+
+  --feat-exon: #eceff3;
+  --feat-exon-line: #94a3b8;
+  --feat-cds: #e3efe6;
+  --feat-cds-line: #6b9e7a;
+  --feat-domain: #e0eaf5;
+  --feat-domain-line: #7c93b0;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-pop: 0 8px 24px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.1);
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  --fs-2xs: 11px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 18px;
+  --fs-2xl: 20px;
+
+  --content: 1200px;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --stage-bg: #0b1020;
+  --stage-text: #f1f5f9;
+  --stage-muted: #94a3b8;
+  --stage-accent: #a5b4fc;
+
+  --wash: radial-gradient(1200px 600px at 10% -10%, rgba(99, 102, 241, 0.16), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(34, 197, 94, 0.06), transparent 60%),
+    radial-gradient(1000px 700px at 50% 110%, rgba(59, 130, 246, 0.08), transparent 60%);
+  --glass: rgba(21, 27, 46, 0.62);
+  --glass-strong: rgba(21, 27, 46, 0.78);
+  --glass-edge: rgba(255, 255, 255, 0.08);
+  --glass-hi: rgba(255, 255, 255, 0.06);
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 28px rgba(0, 0, 0, 0.35);
+
+  --bg: #0b1020;
+  --surface: #151b2e;
+  --surface-sunken: #0d1326;
+  --border: #232d46;
+  --border-strong: #334160;
+  --border-subtle: #192238;
+
+  --text: #f1f5f9;
+  --text-2: #cbd5e1;
+  --text-3: #94a3b8;
+
+  --accent: #8882ed; /* the light accent's hue, lightened to read on the dark ground */
+  --accent-hover: #aaa6f2;
+  --accent-soft: rgba(99, 102, 241, 0.2);
+
+  --ink: #f8fafc;
+  --ink-hover: #e2e8f0;
+  --on-ink: #0b1020;
+  --nt-ink: #ffffff;
+
+  --ok: #4ade80;
+  --ok-soft: rgba(22, 101, 52, 0.35);
+  --warn: #fbbf24;
+  --warn-soft: rgba(146, 64, 14, 0.35);
+  --bad: #f87171;
+  --bad-soft: rgba(153, 27, 27, 0.35);
+
+  --tooltip-bg: #1e293b;
+  --tooltip-text: #f1f5f9;
+
+  --nt-gap: #94a3b8;
+
+  --feat-exon: #1e2638;
+  --feat-exon-line: #64748b;
+  --feat-cds: #16291e;
+  --feat-cds-line: #6b9e7a;
+  --feat-domain: #172238;
+  --feat-domain-line: #7c93b0;
+
+  --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.3);
+  color-scheme: dark;
+}

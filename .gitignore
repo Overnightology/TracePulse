@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.egg-info/
+.pytest_cache/
+__pycache__/
+test-results/
+playwright-report/
+.venv/
+data/
+data-e2e/
+data-e2e/
+node_modules/
+
+# LibreOffice lock files left by the docx build
+.~lock.*#
+
+# Written by a deployment into its git-archive copy; see packages/server/src/version.ts
+BUILD_VERSION.json

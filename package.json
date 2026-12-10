@@ -1,0 +1,15 @@
+{
+  "name": "tracepulse",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "npm --prefix packages/rules install && npm --prefix packages/rules run build && npm --prefix packages/annotation install && npm --prefix packages/annotation run build && npm --prefix packages/server install && npm --prefix packages/web-ui install",
+    "dev": "node scripts/dev.mjs",
+    "seed": "npm --prefix packages/server run seed",
+    "examples": "node scripts/build-examples.mjs",
+    "test": "(cd packages/engine-dsp && python3 -m pytest -q) && npm --prefix packages/rules test && npm --prefix packages/annotation test && npm --prefix packages/server test && npm --prefix packages/web-ui test",
+    "e2e": "npm --prefix packages/web-ui run test:e2e"
+  },
+  "license": "AGPL-3.0-only"
+}

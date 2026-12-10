@@ -1,0 +1,69 @@
+{
+  "name": "@tracepulse/annotation",
+  "version": "1.0.1",
+  "description": "Transcript, protein and consequence annotation for an edited read",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "tracepulse-annotate": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ensembl": {
+      "types": "./dist/ensembl.d.ts",
+      "import": "./dist/ensembl.js"
+    },
+    "./uniprot": {
+      "types": "./dist/uniprot.d.ts",
+      "import": "./dist/uniprot.js"
+    },
+    "./orf": {
+      "types": "./dist/orf.d.ts",
+      "import": "./dist/orf.js"
+    },
+    "./nmd": {
+      "types": "./dist/nmd.d.ts",
+      "import": "./dist/nmd.js"
+    },
+    "./pipeline": {
+      "types": "./dist/pipeline.d.ts",
+      "import": "./dist/pipeline.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "annotate": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "crispr",
+    "sanger",
+    "annotation",
+    "nmd",
+    "orf-translation",
+    "uniprot",
+    "ensembl"
+  ],
+  "author": "Masoud Nasri",
+  "license": "AGPL-3.0-only",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.128.0",
+    "@tracepulse/rules": "file:../rules"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.6"
+  }
+}

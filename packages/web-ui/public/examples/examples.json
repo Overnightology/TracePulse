@@ -1,0 +1,134 @@
+[
+  {
+    "key": "M1_knockout_exon2",
+    "title": "Knockout · single guide",
+    "summary": "Cas9 RNP at ELANE exon 2: clones, a pool, paired reverse reads and one failed read.",
+    "mode": "KNOCKOUT",
+    "sample_source": "CLONE",
+    "name": "Example: knockout, ELANE exon 2",
+    "guide": "CTGCGCGGAGGCCACTTCTG",
+    "target": "ENST00000263621",
+    "species": "homo_sapiens",
+    "reference": "M1_knockout_exon2/M1_01_WT_control.ab1",
+    "reference_reverse": "M1_knockout_exon2/M1_01_WT_control_R.ab1",
+    "samples": [
+      "M1_knockout_exon2/M1_02_homozygous_del1.ab1",
+      "M1_knockout_exon2/M1_03_heterozygous_del1.ab1",
+      "M1_knockout_exon2/M1_04_compound_het_del1_ins1.ab1",
+      "M1_knockout_exon2/M1_05_compound_het_del5_del11.ab1",
+      "M1_knockout_exon2/M1_06_homozygous_del3_in_frame.ab1",
+      "M1_knockout_exon2/M1_07_mosaic_four_alleles.ab1",
+      "M1_knockout_exon2/M1_08_bulk_pool_60pct_indel.ab1",
+      "M1_knockout_exon2/M1_02_homozygous_del1_R.ab1",
+      "M1_knockout_exon2/M1_11_failed_read_low_template.ab1"
+    ],
+    "zip": "M1_knockout_exon2.zip"
+  },
+  {
+    "key": "M2_excision_promoter",
+    "title": "Knockout · paired-guide excision",
+    "summary": "Two Cas9 guides removing 42 bp of the ELANE promoter.",
+    "mode": "KNOCKOUT",
+    "sample_source": "CLONE",
+    "name": "Example: promoter excision, ELANE",
+    "guide": "GAGGCCGTTGCATTGCCCCA",
+    "guide2": "GGGCTATAAGAGGAGCCGGG",
+    "target": "ENST00000263621",
+    "species": "homo_sapiens",
+    "reference": "M2_excision_promoter/M2_01_WT_control.ab1",
+    "samples": [
+      "M2_excision_promoter/M2_02_homozygous_excision.ab1",
+      "M2_excision_promoter/M2_03_heterozygous_excision.ab1",
+      "M2_excision_promoter/M2_04_excision_plus_indel.ab1",
+      "M2_excision_promoter/M2_05_single_cut_indels_only.ab1"
+    ],
+    "zip": "M2_excision_promoter.zip"
+  },
+  {
+    "key": "M3_cbe_exon4_stop",
+    "title": "Base editing · CBE stop codon",
+    "summary": "BE4max writing CAG>TAG at Gln134, a pool series from 10 to 100%.",
+    "mode": "BASE_EDITING",
+    "sample_source": "POOL",
+    "editor": "CBE",
+    "window_start": 4,
+    "window_end": 8,
+    "name": "Example: CBE, ELANE exon 4",
+    "guide": "CGTGCAGGTGGCCCAGCTGC",
+    "target": "ENST00000263621",
+    "species": "homo_sapiens",
+    "reference": "M3_cbe_exon4_stop/M3_01_WT_control.ab1",
+    "samples": [
+      "M3_cbe_exon4_stop/M3_02_edited_100pct.ab1",
+      "M3_cbe_exon4_stop/M3_03_edited_75pct.ab1",
+      "M3_cbe_exon4_stop/M3_04_edited_50pct.ab1",
+      "M3_cbe_exon4_stop/M3_05_edited_25pct.ab1",
+      "M3_cbe_exon4_stop/M3_06_edited_10pct.ab1",
+      "M3_cbe_exon4_stop/M3_07_edited_with_bystander.ab1"
+    ],
+    "zip": "M3_cbe_exon4_stop.zip"
+  },
+  {
+    "key": "M4_abe_tata_box",
+    "title": "Base editing · ABE promoter",
+    "summary": "ABE8e converting the adenines of the ELANE TATA box.",
+    "mode": "BASE_EDITING",
+    "sample_source": "POOL",
+    "editor": "ABE",
+    "window_start": 4,
+    "window_end": 9,
+    "name": "Example: ABE, ELANE TATA box",
+    "guide": "GGGCTATAAGAGGAGCCGGG",
+    "target": "ENST00000263621",
+    "species": "homo_sapiens",
+    "reference": "M4_abe_tata_box/M4_01_WT_control.ab1",
+    "samples": [
+      "M4_abe_tata_box/M4_02_all_three_converted.ab1",
+      "M4_abe_tata_box/M4_03_mixed_products_high.ab1",
+      "M4_abe_tata_box/M4_04_mixed_products_mid.ab1",
+      "M4_abe_tata_box/M4_05_mixed_products_low.ab1",
+      "M4_abe_tata_box/M4_06_heterozygous_full_conversion.ab1"
+    ],
+    "zip": "M4_abe_tata_box.zip"
+  },
+  {
+    "key": "M5_hdr_G214R",
+    "title": "HDR knock-in · p.Gly214Arg",
+    "summary": "Cas9 with a 100 nt ssODN installing c.640G>A.",
+    "mode": "HDR",
+    "sample_source": "CLONE",
+    "name": "Example: HDR, ELANE p.Gly214Arg",
+    "guide": "GTCTGCAACGGGCTAATCCA",
+    "donor": "CTGCCTCCACAGGGGGACTCCGGCAGCCCCTTGGTCTGCAACGGGCTAATCCACAGAATTGCCTCCTTCGTCCGGGGAGGCTGCGCCTCAGGGCTCTACC",
+    "target": "ENST00000263621",
+    "species": "homo_sapiens",
+    "reference": "M5_hdr_G214R/M5_01_WT_control.ab1",
+    "samples": [
+      "M5_hdr_G214R/M5_02_homozygous_knockin.ab1",
+      "M5_hdr_G214R/M5_03_heterozygous_knockin.ab1",
+      "M5_hdr_G214R/M5_04_knockin_with_indel.ab1",
+      "M5_hdr_G214R/M5_05_knockin_10pct_pool.ab1"
+    ],
+    "zip": "M5_hdr_G214R.zip"
+  },
+  {
+    "key": "M6_prime_G214R",
+    "title": "Prime editing · p.Gly214Arg",
+    "summary": "PE3 writing the same c.640G>A substitution.",
+    "mode": "PRIME_EDITING",
+    "sample_source": "POOL",
+    "name": "Example: prime editing, ELANE p.Gly214Arg",
+    "guide": "GTCTGCAACGGGCTAATCCA",
+    "pegrna_extension": "GGAGGCAATTCTGTGGATTAGCCCGTTGC",
+    "target": "ENST00000263621",
+    "species": "homo_sapiens",
+    "reference": "M6_prime_G214R/M6_01_WT_control.ab1",
+    "samples": [
+      "M6_prime_G214R/M6_02_precise_edit_50pct.ab1",
+      "M6_prime_G214R/M6_03_precise_edit_homozygous.ab1",
+      "M6_prime_G214R/M6_04_edit_plus_pe3_indel.ab1",
+      "M6_prime_G214R/M6_05_edit_10pct_pool.ab1"
+    ],
+    "zip": "M6_prime_G214R.zip"
+  }
+]

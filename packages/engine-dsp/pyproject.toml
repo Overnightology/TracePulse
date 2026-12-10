@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracepulse-dsp"
+version = "0.3.0"
+description = "Digital signal processing engine for TracePulse Sanger chromatogram deconvolution"
+readme = "README.md"
+license = { text = "AGPL-3.0-only" }
+requires-python = ">=3.10"
+dependencies = [
+    "biopython>=1.80",
+    "numpy>=1.20",
+    "primer3-py>=2.0",
+    "scipy>=1.8",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tracepulse_dsp*", "engine_dsp*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

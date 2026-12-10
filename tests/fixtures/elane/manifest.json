@@ -1,0 +1,1457 @@
+{
+  "panel": "TracePulse ELANE benchmark panel",
+  "status": "simulated reads, not experimental data",
+  "gene": {
+    "symbol": "ELANE",
+    "ensembl_gene": "ENSG00000197561",
+    "transcript": "ENST00000263621",
+    "assembly": "GRCh38",
+    "reference_fasta": "ELANE_GRCh38_chr19_851800_856700.fa",
+    "reference_span": "chr19:851800-856700"
+  },
+  "modules": [
+    {
+      "key": "M1_knockout_exon2",
+      "title": "Cas9 knockout at ELANE exon 2",
+      "chemistry": "SpCas9 RNP, single guide",
+      "intent": "Biallelic frameshift knockout of ELANE. The cut falls in exon 2, which carries the N terminus of the mature protease, so a frameshift here removes the enzyme.",
+      "guides": [
+        {
+          "name": "ELANE-ex2-g1",
+          "protospacer_5_to_3": "CTGCGCGGAGGCCACTTCTG",
+          "pam": "CGG",
+          "strand": "+",
+          "protospacer_span": "chr19:852953-852972",
+          "pam_span": "chr19:852973-852975",
+          "blunt_cut_between": "chr19:852969 and 852970",
+          "gc_fraction": 0.7,
+          "source": "guide from the authors' published ELANE work"
+        }
+      ],
+      "reagents": {},
+      "read_span": "chr19:852800-853279",
+      "read_length": 480,
+      "samples": [
+        {
+          "sample_id": "M1_01_WT_control",
+          "file": "M1_knockout_exon2/M1_01_WT_control.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "unedited wild type",
+          "expected_clone_action": "not a clone, reference control",
+          "note": "untransfected control, the reference read for every M1 sample"
+        },
+        {
+          "sample_id": "M1_02_homozygous_del1",
+          "file": "M1_knockout_exon2/M1_02_homozygous_del1.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "del 1 bp at the cut",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": "1 bp deletion at the cut"
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous 1 bp deletion, frameshift",
+          "expected_clone_action": "keep",
+          "note": ""
+        },
+        {
+          "sample_id": "M1_03_heterozygous_del1",
+          "file": "M1_knockout_exon2/M1_03_heterozygous_del1.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 0.5,
+              "edits": []
+            },
+            {
+              "label": "del 1 bp",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "heterozygous, one frameshift allele over wild type",
+          "expected_clone_action": "discard, wild-type allele retained",
+          "note": ""
+        },
+        {
+          "sample_id": "M1_04_compound_het_del1_ins1",
+          "file": "M1_knockout_exon2/M1_04_compound_het_del1_ins1.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "del 1 bp",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "ins 1 bp (T)",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "T",
+                  "length_change": 1,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "compound heterozygous, two frameshift alleles",
+          "expected_clone_action": "keep",
+          "note": "the two alleles shift the trace in opposite directions"
+        },
+        {
+          "sample_id": "M1_05_compound_het_del5_del11",
+          "file": "M1_knockout_exon2/M1_05_compound_het_del5_del11.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "del 5 bp",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:852966-852970",
+                  "replacement": "(deleted)",
+                  "length_change": -5,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 11 bp",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:852963-852973",
+                  "replacement": "(deleted)",
+                  "length_change": -11,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "compound heterozygous, two frameshift alleles",
+          "expected_clone_action": "keep",
+          "note": ""
+        },
+        {
+          "sample_id": "M1_06_homozygous_del3_in_frame",
+          "file": "M1_knockout_exon2/M1_06_homozygous_del3_in_frame.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "del 3 bp, in frame",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:852968-852970",
+                  "replacement": "(deleted)",
+                  "length_change": -3,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous 3 bp deletion, in frame",
+          "expected_clone_action": "discard, in-frame deletion is not a knockout",
+          "note": "the trap case for a knockout screen: fully edited but in frame"
+        },
+        {
+          "sample_id": "M1_07_mosaic_four_alleles",
+          "file": "M1_knockout_exon2/M1_07_mosaic_four_alleles.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 34.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 0.3,
+              "edits": []
+            },
+            {
+              "label": "del 1 bp",
+              "frequency": 0.3,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "ins 1 bp (T)",
+              "frequency": 0.2,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "T",
+                  "length_change": 1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 4 bp",
+              "frequency": 0.2,
+              "edits": [
+                {
+                  "span": "chr19:852967-852970",
+                  "replacement": "(deleted)",
+                  "length_change": -4,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "mosaic, more than two alleles",
+          "expected_clone_action": "discard, not clonal",
+          "note": ""
+        },
+        {
+          "sample_id": "M1_08_bulk_pool_60pct_indel",
+          "file": "M1_knockout_exon2/M1_08_bulk_pool_60pct_indel.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 36.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 0.4,
+              "edits": []
+            },
+            {
+              "label": "del 1 bp",
+              "frequency": 0.35,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 7 bp",
+              "frequency": 0.25,
+              "edits": [
+                {
+                  "span": "chr19:852965-852971",
+                  "replacement": "(deleted)",
+                  "length_change": -7,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "bulk population, 60 percent indel",
+          "expected_clone_action": "not a clone, editing efficiency readout",
+          "note": "edited pool three days after nucleofection"
+        },
+        {
+          "sample_id": "M1_09_WT_control_reverse",
+          "file": "M1_knockout_exon2/M1_09_WT_control_reverse.ab1",
+          "orientation": "reverse",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "unedited wild type",
+          "expected_clone_action": "not a clone, reference control",
+          "note": "reverse primer read of M1_01, for forward and reverse pairing"
+        },
+        {
+          "sample_id": "M1_10_homozygous_del1_reverse",
+          "file": "M1_knockout_exon2/M1_10_homozygous_del1_reverse.ab1",
+          "orientation": "reverse",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "del 1 bp at the cut",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:852969-852969",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous 1 bp deletion, frameshift",
+          "expected_clone_action": "keep",
+          "note": "reverse primer read of M1_02"
+        },
+        {
+          "sample_id": "M1_11_failed_read_low_template",
+          "file": "M1_knockout_exon2/M1_11_failed_read_low_template.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852800-853279",
+          "signal_to_noise_target": 5.0,
+          "failure_mode": "LOW_TEMPLATE_CONCENTRATION",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "not callable",
+          "expected_clone_action": "repeat the read",
+          "note": "too little template, the read should be rejected before it is called"
+        }
+      ]
+    },
+    {
+      "key": "M2_excision_promoter",
+      "title": "Paired-guide excision of the ELANE promoter",
+      "chemistry": "SpCas9 RNP, two guides 5' of the coding sequence",
+      "intent": "Shut ELANE off at the promoter rather than editing the protein. The two cuts lie 42 bp apart and the excised segment carries the TATAAG element at chr19:852,272-852,277, so both cuts and the joined product are visible in one read.",
+      "guides": [
+        {
+          "name": "ELANE-prom-g1",
+          "protospacer_5_to_3": "GAGGCCGTTGCATTGCCCCA",
+          "pam": "CGG",
+          "strand": "-",
+          "protospacer_span": "chr19:852240-852259",
+          "pam_span": "chr19:852237-852239",
+          "blunt_cut_between": "chr19:852242 and 852243",
+          "gc_fraction": 0.65,
+          "source": "guide from the authors' published ELANE work"
+        },
+        {
+          "name": "ELANE-prom-g2",
+          "protospacer_5_to_3": "GGGCTATAAGAGGAGCCGGG",
+          "pam": "CGG",
+          "strand": "+",
+          "protospacer_span": "chr19:852268-852287",
+          "pam_span": "chr19:852288-852290",
+          "blunt_cut_between": "chr19:852284 and 852285",
+          "gc_fraction": 0.65,
+          "source": "guide from the authors' published ELANE work"
+        }
+      ],
+      "reagents": {
+        "excised segment": "chr19:852243-852284, 42 bp",
+        "TATA element": "chr19:852272-852277, TATAAG",
+        "distance from the 3' cut to the ATG": "45 bp"
+      },
+      "read_span": "chr19:852080-852639",
+      "read_length": 560,
+      "samples": [
+        {
+          "sample_id": "M2_01_WT_control",
+          "file": "M2_excision_promoter/M2_01_WT_control.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852080-852639",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "unedited wild type",
+          "expected_clone_action": "not a clone, reference control",
+          "note": ""
+        },
+        {
+          "sample_id": "M2_02_homozygous_excision",
+          "file": "M2_excision_promoter/M2_02_homozygous_excision.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852080-852639",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "excision of 42 bp, both cuts joined",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:852243-852284",
+                  "replacement": "(deleted)",
+                  "length_change": -42,
+                  "label": "promoter segment excised"
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous promoter excision",
+          "expected_clone_action": "keep, confirm loss of expression",
+          "note": ""
+        },
+        {
+          "sample_id": "M2_03_heterozygous_excision",
+          "file": "M2_excision_promoter/M2_03_heterozygous_excision.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852080-852639",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 0.5,
+              "edits": []
+            },
+            {
+              "label": "excision of 42 bp",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:852243-852284",
+                  "replacement": "(deleted)",
+                  "length_change": -42,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "heterozygous excision over wild type",
+          "expected_clone_action": "discard, wild-type allele retained",
+          "note": ""
+        },
+        {
+          "sample_id": "M2_04_excision_plus_indel",
+          "file": "M2_excision_promoter/M2_04_excision_plus_indel.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852080-852639",
+          "signal_to_noise_target": 35.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "excision of 42 bp",
+              "frequency": 0.4,
+              "edits": [
+                {
+                  "span": "chr19:852243-852284",
+                  "replacement": "(deleted)",
+                  "length_change": -42,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 1 bp at the 5' cut only",
+              "frequency": 0.35,
+              "edits": [
+                {
+                  "span": "chr19:852242-852242",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.25,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "mixed, excision and single-cut indel",
+          "expected_clone_action": "discard, not clonal",
+          "note": "the usual paired-guide outcome: only one cut repaired in some alleles"
+        },
+        {
+          "sample_id": "M2_05_single_cut_indels_only",
+          "file": "M2_excision_promoter/M2_05_single_cut_indels_only.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852080-852639",
+          "signal_to_noise_target": 35.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "del 4 bp at the 3' cut",
+              "frequency": 0.45,
+              "edits": [
+                {
+                  "span": "chr19:852282-852285",
+                  "replacement": "(deleted)",
+                  "length_change": -4,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 1 bp at the 5' cut",
+              "frequency": 0.3,
+              "edits": [
+                {
+                  "span": "chr19:852242-852242",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.25,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "mixed, both cuts repaired separately, no excision",
+          "expected_clone_action": "discard, not clonal and the segment is retained",
+          "note": "the pair fired but the excision never formed, which must not be read as one"
+        }
+      ]
+    },
+    {
+      "key": "M3_cbe_exon4_stop",
+      "title": "Cytosine base editing, CAG to TAG at Gln134",
+      "chemistry": "BE4max, SpCas9 nickase",
+      "intent": "Silence ELANE without a double-strand break. The target C sits at protospacer position 5 and is the only C in positions 4 to 8, so the C to T conversion can be read off one position.",
+      "guides": [
+        {
+          "name": "ELANE-ex4-CBE-g1",
+          "protospacer_5_to_3": "CGTGCAGGTGGCCCAGCTGC",
+          "pam": "CGG",
+          "strand": "+",
+          "protospacer_span": "chr19:855593-855612",
+          "pam_span": "chr19:855613-855615",
+          "blunt_cut_between": "chr19:855609 and 855610",
+          "gc_fraction": 0.75,
+          "source": "designed for this panel, not from the published work"
+        }
+      ],
+      "reagents": {
+        "target base": "chr19:855597 C>T, protospacer position 5",
+        "bystander base": "chr19:855605 C>T, protospacer position 13"
+      },
+      "read_span": "chr19:855450-855929",
+      "read_length": 480,
+      "samples": [
+        {
+          "sample_id": "M3_01_WT_control",
+          "file": "M3_cbe_exon4_stop/M3_01_WT_control.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855450-855929",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "unedited wild type",
+          "expected_clone_action": "not a clone, reference control",
+          "note": ""
+        },
+        {
+          "sample_id": "M3_02_edited_100pct",
+          "file": "M3_cbe_exon4_stop/M3_02_edited_100pct.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855450-855929",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "C>T on both alleles",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:855597-855597",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": "CAG>TAG"
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous premature stop at codon 134",
+          "expected_clone_action": "keep",
+          "note": ""
+        },
+        {
+          "sample_id": "M3_03_edited_75pct",
+          "file": "M3_cbe_exon4_stop/M3_03_edited_75pct.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855450-855929",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "C>T",
+              "frequency": 0.75,
+              "edits": [
+                {
+                  "span": "chr19:855597-855597",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.25,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 75 percent C to T",
+          "expected_clone_action": "not a clone, editing efficiency readout",
+          "note": ""
+        },
+        {
+          "sample_id": "M3_04_edited_50pct",
+          "file": "M3_cbe_exon4_stop/M3_04_edited_50pct.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855450-855929",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "C>T",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:855597-855597",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.5,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "heterozygous stop, or a 50 percent pool",
+          "expected_clone_action": "discard as a clone, wild-type allele retained",
+          "note": ""
+        },
+        {
+          "sample_id": "M3_05_edited_25pct",
+          "file": "M3_cbe_exon4_stop/M3_05_edited_25pct.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855450-855929",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "C>T",
+              "frequency": 0.25,
+              "edits": [
+                {
+                  "span": "chr19:855597-855597",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.75,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 25 percent C to T",
+          "expected_clone_action": "not a clone, editing efficiency readout",
+          "note": ""
+        },
+        {
+          "sample_id": "M3_06_edited_10pct",
+          "file": "M3_cbe_exon4_stop/M3_06_edited_10pct.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855450-855929",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "C>T",
+              "frequency": 0.1,
+              "edits": [
+                {
+                  "span": "chr19:855597-855597",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.9,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 10 percent C to T",
+          "expected_clone_action": "not a clone, near the limit of the read",
+          "note": "tests the low end, where a shoulder is easy to miss"
+        },
+        {
+          "sample_id": "M3_07_edited_with_bystander",
+          "file": "M3_cbe_exon4_stop/M3_07_edited_with_bystander.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855450-855929",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "C>T at both target and bystander",
+              "frequency": 0.3,
+              "edits": [
+                {
+                  "span": "chr19:855597-855597",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:855605-855605",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "C>T at the target only",
+              "frequency": 0.45,
+              "edits": [
+                {
+                  "span": "chr19:855597-855597",
+                  "replacement": "T",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.25,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 75 percent target editing with a bystander",
+          "expected_clone_action": "not a clone, editing efficiency readout",
+          "note": "the bystander must be reported separately from the target C"
+        }
+      ]
+    },
+    {
+      "key": "M4_abe_tata_box",
+      "title": "Adenine base editing of the ELANE promoter TATA element",
+      "chemistry": "ABE8e, SpCas9 nickase",
+      "intent": "Silence ELANE without cutting, by converting the adenines of the TATAAG element at chr19:852,272-852,277. The guide is the same one used as the 3' guide of the excision pair, and ABE8e converts more than one A in an A-rich window, so the products are a mixture of single, double and triple conversions.",
+      "guides": [
+        {
+          "name": "ELANE-prom-g2",
+          "protospacer_5_to_3": "GGGCTATAAGAGGAGCCGGG",
+          "pam": "CGG",
+          "strand": "+",
+          "protospacer_span": "chr19:852268-852287",
+          "pam_span": "chr19:852288-852290",
+          "blunt_cut_between": "chr19:852284 and 852285",
+          "gc_fraction": 0.65,
+          "source": "guide from the authors' published ELANE work"
+        }
+      ],
+      "reagents": {
+        "TATA element": "chr19:852272-852277, TATAAG",
+        "target adenines": "protospacer positions 6, 8 and 9: chr19:852273, chr19:852275, chr19:852276",
+        "intended outcome": "TATAAG read as TGTGGG when all three convert"
+      },
+      "read_span": "chr19:852120-852599",
+      "read_length": 480,
+      "samples": [
+        {
+          "sample_id": "M4_01_WT_control",
+          "file": "M4_abe_tata_box/M4_01_WT_control.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852120-852599",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "unedited wild type",
+          "expected_clone_action": "not a clone, reference control",
+          "note": ""
+        },
+        {
+          "sample_id": "M4_02_all_three_converted",
+          "file": "M4_abe_tata_box/M4_02_all_three_converted.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852120-852599",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "A6, A8 and A9 all converted",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": "A6>G"
+                },
+                {
+                  "span": "chr19:852275-852275",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": "A8>G"
+                },
+                {
+                  "span": "chr19:852276-852276",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": "A9>G"
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous TATA element disrupted at all three adenines",
+          "expected_clone_action": "keep, confirm loss of expression",
+          "note": ""
+        },
+        {
+          "sample_id": "M4_03_mixed_products_high",
+          "file": "M4_abe_tata_box/M4_03_mixed_products_high.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852120-852599",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "A6, A8 and A9 converted",
+              "frequency": 0.45,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:852275-852275",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:852276-852276",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "A6 and A8 converted",
+              "frequency": 0.3,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:852275-852275",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "A6 converted only",
+              "frequency": 0.15,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.1,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 90 percent conversion at A6 and less at A8 and A9",
+          "expected_clone_action": "not a clone, editing efficiency readout",
+          "note": "the per-position pattern ABE8e usually gives on an A-rich window"
+        },
+        {
+          "sample_id": "M4_04_mixed_products_mid",
+          "file": "M4_abe_tata_box/M4_04_mixed_products_mid.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852120-852599",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "A6 and A8 converted",
+              "frequency": 0.3,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:852275-852275",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "A6 converted only",
+              "frequency": 0.2,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.5,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 50 percent conversion at A6, 30 percent at A8",
+          "expected_clone_action": "not a clone, editing efficiency readout",
+          "note": ""
+        },
+        {
+          "sample_id": "M4_05_mixed_products_low",
+          "file": "M4_abe_tata_box/M4_05_mixed_products_low.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852120-852599",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "A6 and A8 converted",
+              "frequency": 0.1,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:852275-852275",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "A6 converted only",
+              "frequency": 0.15,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.75,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 25 percent conversion at A6, 10 percent at A8",
+          "expected_clone_action": "not a clone, near the limit of the read",
+          "note": ""
+        },
+        {
+          "sample_id": "M4_06_heterozygous_full_conversion",
+          "file": "M4_abe_tata_box/M4_06_heterozygous_full_conversion.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:852120-852599",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "A6, A8 and A9 converted on one allele",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:852273-852273",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:852275-852275",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                },
+                {
+                  "span": "chr19:852276-852276",
+                  "replacement": "G",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.5,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "heterozygous TATA element disruption",
+          "expected_clone_action": "discard as a clone, wild-type promoter retained",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "key": "M5_hdr_G214R",
+      "title": "ssODN knock-in of the SCN allele p.Gly214Arg",
+      "chemistry": "SpCas9 RNP with a 100 nt ssODN donor",
+      "intent": "Build an isogenic SCN model by installing c.640G>A, p.Gly214Arg (G185R in the legacy numbering that omits the propeptide). The edit destroys the CGG PAM, so the repaired allele is not cut again.",
+      "guides": [
+        {
+          "name": "ELANE-ex5-g1",
+          "protospacer_5_to_3": "GTCTGCAACGGGCTAATCCA",
+          "pam": "CGG",
+          "strand": "+",
+          "protospacer_span": "chr19:855979-855998",
+          "pam_span": "chr19:855999-856001",
+          "blunt_cut_between": "chr19:855995 and 855996",
+          "gc_fraction": 0.55,
+          "source": "designed for this panel, not from the published work"
+        }
+      ],
+      "reagents": {
+        "edit": "chr19:856000 G>A, c.640G>A, p.Gly214Arg",
+        "cut to edit distance": "5 bp",
+        "donor": "100 nt ssODN centred on the cut, 50 nt of homology each side",
+        "ssODN sense 5'-3'": "CTGCCTCCACAGGGGGACTCCGGCAGCCCCTTGGTCTGCAACGGGCTAATCCACAGAATTGCCTCCTTCGTCCGGGGAGGCTGCGCCTCAGGGCTCTACC",
+        "ssODN antisense 5'-3'": "GGTAGAGCCCTGAGGCGCAGCCTCCCCGGACGAAGGAGGCAATTCTGTGGATTAGCCCGTTGCAGACCAAGGGGCTGCCGGAGTCCCCCTGTGGAGGCAG"
+      },
+      "read_span": "chr19:855820-856299",
+      "read_length": 480,
+      "samples": [
+        {
+          "sample_id": "M5_01_WT_control",
+          "file": "M5_hdr_G214R/M5_01_WT_control.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "unedited wild type",
+          "expected_clone_action": "not a clone, reference control",
+          "note": ""
+        },
+        {
+          "sample_id": "M5_02_homozygous_knockin",
+          "file": "M5_hdr_G214R/M5_02_homozygous_knockin.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A on both alleles",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": "c.640G>A"
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous p.Gly214Arg",
+          "expected_clone_action": "keep",
+          "note": ""
+        },
+        {
+          "sample_id": "M5_03_heterozygous_knockin",
+          "file": "M5_hdr_G214R/M5_03_heterozygous_knockin.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.5,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "heterozygous p.Gly214Arg",
+          "expected_clone_action": "keep, this is the patient genotype",
+          "note": "SCN is dominant, so the heterozygote is the model that is wanted"
+        },
+        {
+          "sample_id": "M5_04_knockin_with_indel",
+          "file": "M5_hdr_G214R/M5_04_knockin_with_indel.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 35.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A",
+              "frequency": 0.3,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 1 bp at the cut",
+              "frequency": 0.4,
+              "edits": [
+                {
+                  "span": "chr19:855995-855995",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.3,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "mixed, knock-in over an indel allele",
+          "expected_clone_action": "discard, the second allele carries an indel",
+          "note": "the common failure: one allele takes the donor, the other takes an indel"
+        },
+        {
+          "sample_id": "M5_05_knockin_10pct_pool",
+          "file": "M5_hdr_G214R/M5_05_knockin_10pct_pool.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 35.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A",
+              "frequency": 0.1,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 1 bp at the cut",
+              "frequency": 0.25,
+              "edits": [
+                {
+                  "span": "chr19:855995-855995",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.65,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 10 percent knock-in",
+          "expected_clone_action": "not a clone, screen more clones",
+          "note": "typical ssODN yield in a pool before single-cell cloning"
+        }
+      ]
+    },
+    {
+      "key": "M6_prime_G214R",
+      "title": "Prime editing of the same p.Gly214Arg substitution",
+      "chemistry": "PE3, pegRNA with a 13 nt PBS and a 16 nt RT template",
+      "intent": "Install c.640G>A with no double-strand break and no donor, for a side by side comparison with the ssODN samples at the same base.",
+      "guides": [
+        {
+          "name": "ELANE-ex5-g1",
+          "protospacer_5_to_3": "GTCTGCAACGGGCTAATCCA",
+          "pam": "CGG",
+          "strand": "+",
+          "protospacer_span": "chr19:855979-855998",
+          "pam_span": "chr19:855999-856001",
+          "blunt_cut_between": "chr19:855995 and 855996",
+          "gc_fraction": 0.55,
+          "source": "designed for this panel, not from the published work"
+        }
+      ],
+      "reagents": {
+        "edit": "chr19:856000 G>A, c.640G>A, p.Gly214Arg",
+        "nick": "chr19:855995, plus strand, 5 nt 5' of the edit",
+        "PBS": "13 nt, ATTAGCCCGTTGC",
+        "RT template": "16 nt, GGAGGCAATTCTGTGG, which places the edit 5 nt from the nick and leaves 11 nt of homology beyond it",
+        "pegRNA 3' extension 5'-3'": "GGAGGCAATTCTGTGGATTAGCCCGTTGC",
+        "PE3 nicking guide": "CCCTGTGGAGGCAGACAAGG TGG, minus strand, nick at chr19:855942, 53 nt from the pegRNA nick"
+      },
+      "read_span": "chr19:855820-856299",
+      "read_length": 480,
+      "samples": [
+        {
+          "sample_id": "M6_01_WT_control",
+          "file": "M6_prime_G214R/M6_01_WT_control.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "wild type",
+              "frequency": 1.0,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "unedited wild type",
+          "expected_clone_action": "not a clone, reference control",
+          "note": ""
+        },
+        {
+          "sample_id": "M6_02_precise_edit_50pct",
+          "file": "M6_prime_G214R/M6_02_precise_edit_50pct.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A",
+              "frequency": 0.5,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.5,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "heterozygous p.Gly214Arg",
+          "expected_clone_action": "keep, this is the patient genotype",
+          "note": ""
+        },
+        {
+          "sample_id": "M6_03_precise_edit_homozygous",
+          "file": "M6_prime_G214R/M6_03_precise_edit_homozygous.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A",
+              "frequency": 1.0,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            }
+          ],
+          "expected_genotype": "homozygous p.Gly214Arg",
+          "expected_clone_action": "keep",
+          "note": ""
+        },
+        {
+          "sample_id": "M6_04_edit_plus_pe3_indel",
+          "file": "M6_prime_G214R/M6_04_edit_plus_pe3_indel.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 36.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A",
+              "frequency": 0.3,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "del 1 bp at the nick",
+              "frequency": 0.15,
+              "edits": [
+                {
+                  "span": "chr19:855995-855995",
+                  "replacement": "(deleted)",
+                  "length_change": -1,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.55,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 30 percent precise edit, 15 percent indel",
+          "expected_clone_action": "not a clone, editing efficiency readout",
+          "note": "the PE3 nicking guide raises indels, which must be reported apart from the edit"
+        },
+        {
+          "sample_id": "M6_05_edit_10pct_pool",
+          "file": "M6_prime_G214R/M6_05_edit_10pct_pool.ab1",
+          "orientation": "forward",
+          "read_span": "chr19:855820-856299",
+          "signal_to_noise_target": 38.0,
+          "failure_mode": "NONE",
+          "alleles": [
+            {
+              "label": "c.640G>A",
+              "frequency": 0.1,
+              "edits": [
+                {
+                  "span": "chr19:856000-856000",
+                  "replacement": "A",
+                  "length_change": 0,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "label": "wild type",
+              "frequency": 0.9,
+              "edits": []
+            }
+          ],
+          "expected_genotype": "bulk population, 10 percent precise edit",
+          "expected_clone_action": "not a clone, screen more clones",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

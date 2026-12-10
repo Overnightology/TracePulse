@@ -1,0 +1,14 @@
+{
+  "sample_id": "CLONE_KO_TEST_01",
+  "mean_phred_score": 36.4,
+  "min_phred_in_window": 25.1,
+  "signal_to_noise_ratio": 29.8,
+  "peak_spacing_stdev": 1.35,
+  "uncalled_secondary_peaks_ratio": 0.14,
+  "deconvolution_r_squared": 0.95,
+  "predicted_indel_efficiencies": {
+    "-1": 0.62,
+    "+2": 0.35,
+    "0": 0.03
+  }
+}

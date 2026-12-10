@@ -1,0 +1,42 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install numpy scipy biopython primer3-py pytest
+
+      - name: Install and build the packages
+        run: npm run setup
+
+      - name: Python engine
+        run: python -m pytest -q
+        working-directory: packages/engine-dsp
+
+      - name: Rule engine
+        run: npm --prefix packages/rules test
+
+      - name: Annotation
+        run: npm --prefix packages/annotation test
+
+      - name: Server
+        run: npm --prefix packages/server test
+
+      - name: Web application
+        run: npm --prefix packages/web-ui test

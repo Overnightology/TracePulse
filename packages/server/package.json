@@ -1,0 +1,30 @@
+{
+  "name": "@tracepulse/server",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "start:test": "TRACEPULSE_OFFLINE=1 TRACEPULSE_DATA_DIR=../../data-e2e tsx src/index.ts",
+    "seed": "TRACEPULSE_OFFLINE=1 tsx src/seed.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "depmap:sync": "tsx src/depmap-sync.ts",
+    "usage": "tsx src/usage-report.ts"
+  },
+  "dependencies": {
+    "@fastify/multipart": "^9.0.1",
+    "@tracepulse/annotation": "file:../annotation",
+    "@tracepulse/rules": "file:../rules",
+    "fastify": "^5.1.0",
+    "mmdb-lib": "3.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.6"
+  },
+  "license": "AGPL-3.0-only"
+}

@@ -1,0 +1,510 @@
+[
+  {
+    "sample_id": "SYN_01_WT_pristine",
+    "mean_phred_score": 41.6636,
+    "min_phred_in_window": 40.15,
+    "signal_to_noise_ratio": 20.8808,
+    "peak_spacing_stdev": 1.7503,
+    "uncalled_secondary_peaks_ratio": 0.0732,
+    "deconvolution_r_squared": 0.9763,
+    "predicted_indel_efficiencies": {
+      "-3": 0.029,
+      "0": 0.9684
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_02_WT_clean",
+    "mean_phred_score": 41.4955,
+    "min_phred_in_window": 39.4,
+    "signal_to_noise_ratio": 20.4486,
+    "peak_spacing_stdev": 1.9428,
+    "uncalled_secondary_peaks_ratio": 0.0731,
+    "deconvolution_r_squared": 0.9788,
+    "predicted_indel_efficiencies": {
+      "0": 0.9852,
+      "+6": 0.0101
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_03_WT_med_snr",
+    "mean_phred_score": 41.5864,
+    "min_phred_in_window": 40.1,
+    "signal_to_noise_ratio": 21.5737,
+    "peak_spacing_stdev": 2.0302,
+    "uncalled_secondary_peaks_ratio": 0.0788,
+    "deconvolution_r_squared": 0.9722,
+    "predicted_indel_efficiencies": {
+      "-3": 0.0126,
+      "0": 0.9677,
+      "+3": 0.0064
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_04_WT_baseline_drift",
+    "mean_phred_score": 41.2364,
+    "min_phred_in_window": 39.35,
+    "signal_to_noise_ratio": 16.2831,
+    "peak_spacing_stdev": 1.868,
+    "uncalled_secondary_peaks_ratio": 0.0971,
+    "deconvolution_r_squared": 0.9553,
+    "predicted_indel_efficiencies": {
+      "-4": 0.0155,
+      "-3": 0.0164,
+      "-2": 0.0205,
+      "0": 0.9063,
+      "+2": 0.0207,
+      "+3": 0.0103
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_05_WT_capillary_var",
+    "mean_phred_score": 41.3,
+    "min_phred_in_window": 40.1,
+    "signal_to_noise_ratio": 21.7807,
+    "peak_spacing_stdev": 2.3571,
+    "uncalled_secondary_peaks_ratio": 0.0731,
+    "deconvolution_r_squared": 0.9782,
+    "predicted_indel_efficiencies": {
+      "0": 0.9859,
+      "+2": 0.0081
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_06_KO_homo_del1",
+    "mean_phred_score": 41.0909,
+    "min_phred_in_window": 40.25,
+    "signal_to_noise_ratio": 20.4312,
+    "peak_spacing_stdev": 1.887,
+    "uncalled_secondary_peaks_ratio": 0.0762,
+    "deconvolution_r_squared": 0.9806,
+    "predicted_indel_efficiencies": {
+      "-6": 0.015,
+      "-1": 0.9683,
+      "0": 0.0,
+      "+2": 0.0064
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "BIALLELIC_FRAME_SHIFT_KO",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "-1": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_07_KO_homo_ins1",
+    "mean_phred_score": 41.5545,
+    "min_phred_in_window": 40.35,
+    "signal_to_noise_ratio": 21.2717,
+    "peak_spacing_stdev": 1.8445,
+    "uncalled_secondary_peaks_ratio": 0.0729,
+    "deconvolution_r_squared": 0.9732,
+    "predicted_indel_efficiencies": {
+      "-3": 0.0099,
+      "0": 0.0,
+      "+1": 0.9748,
+      "+4": 0.0078
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "BIALLELIC_FRAME_SHIFT_KO",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "1": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_08_KO_comp_het_del1_ins1",
+    "mean_phred_score": 28.0545,
+    "min_phred_in_window": 14.25,
+    "signal_to_noise_ratio": 22.7544,
+    "peak_spacing_stdev": 1.8238,
+    "uncalled_secondary_peaks_ratio": 0.4577,
+    "deconvolution_r_squared": 0.977,
+    "predicted_indel_efficiencies": {
+      "-3": 0.0075,
+      "-1": 0.4984,
+      "0": 0.0,
+      "+1": 0.4941
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "BIALLELIC_FRAME_SHIFT_KO",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "-1": 0.5,
+        "1": 0.5
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_09_KO_comp_het_del2_ins1",
+    "mean_phred_score": 28.1091,
+    "min_phred_in_window": 14.95,
+    "signal_to_noise_ratio": 21.5968,
+    "peak_spacing_stdev": 1.9,
+    "uncalled_secondary_peaks_ratio": 0.3507,
+    "deconvolution_r_squared": 0.9743,
+    "predicted_indel_efficiencies": {
+      "-4": 0.0071,
+      "-2": 0.5899,
+      "0": 0.0,
+      "+1": 0.3952
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "BIALLELIC_FRAME_SHIFT_KO",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "-2": 0.6,
+        "1": 0.4
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_10_KO_comp_het_ins2_del4",
+    "mean_phred_score": 29.7773,
+    "min_phred_in_window": 17.55,
+    "signal_to_noise_ratio": 13.2229,
+    "peak_spacing_stdev": 1.8792,
+    "uncalled_secondary_peaks_ratio": 0.2538,
+    "deconvolution_r_squared": 0.9703,
+    "predicted_indel_efficiencies": {
+      "-6": 0.0061,
+      "-4": 0.273,
+      "-2": 0.0177,
+      "-1": 0.0083,
+      "0": 0.0,
+      "+2": 0.6809,
+      "+4": 0.0089,
+      "+5": 0.0051
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "BIALLELIC_FRAME_SHIFT_KO",
+      "clone_action": "PICK_AND_EXPAND",
+      "alleles": {
+        "2": 0.7,
+        "-4": 0.3
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_11_HET_wt_del1",
+    "mean_phred_score": 26.1318,
+    "min_phred_in_window": 13.3,
+    "signal_to_noise_ratio": 20.5344,
+    "peak_spacing_stdev": 1.8935,
+    "uncalled_secondary_peaks_ratio": 0.5134,
+    "deconvolution_r_squared": 0.9629,
+    "predicted_indel_efficiencies": {
+      "-3": 0.005,
+      "-1": 0.4822,
+      "0": 0.4885,
+      "+2": 0.0084,
+      "+6": 0.0057
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "HETEROZYGOUS_KO_WT",
+      "clone_action": "RE_SEQUENCE",
+      "alleles": {
+        "0": 0.5,
+        "-1": 0.5
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_12_HET_wt_ins1",
+    "mean_phred_score": 26.6591,
+    "min_phred_in_window": 13.35,
+    "signal_to_noise_ratio": 22.6252,
+    "peak_spacing_stdev": 1.6947,
+    "uncalled_secondary_peaks_ratio": 0.5083,
+    "deconvolution_r_squared": 0.9721,
+    "predicted_indel_efficiencies": {
+      "-3": 0.0087,
+      "-2": 0.0096,
+      "0": 0.4886,
+      "+1": 0.4931
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "HETEROZYGOUS_KO_WT",
+      "clone_action": "RE_SEQUENCE",
+      "alleles": {
+        "0": 0.5,
+        "1": 0.5
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_13_HET_wt_del2",
+    "mean_phred_score": 28.3045,
+    "min_phred_in_window": 14.9,
+    "signal_to_noise_ratio": 20.3105,
+    "peak_spacing_stdev": 1.9479,
+    "uncalled_secondary_peaks_ratio": 0.4125,
+    "deconvolution_r_squared": 0.9738,
+    "predicted_indel_efficiencies": {
+      "-5": 0.0123,
+      "-4": 0.0112,
+      "-3": 0.0061,
+      "-2": 0.5289,
+      "0": 0.4402
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "HETEROZYGOUS_KO_WT",
+      "clone_action": "RE_SEQUENCE",
+      "alleles": {
+        "0": 0.45,
+        "-2": 0.55
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_14_INF_homo_del3",
+    "mean_phred_score": 41.5,
+    "min_phred_in_window": 35.85,
+    "signal_to_noise_ratio": 20.4429,
+    "peak_spacing_stdev": 1.7508,
+    "uncalled_secondary_peaks_ratio": 0.0835,
+    "deconvolution_r_squared": 0.9735,
+    "predicted_indel_efficiencies": {
+      "-6": 0.0186,
+      "-3": 0.9629,
+      "0": 0.0109
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "IN_FRAME_EDIT_ONLY",
+      "clone_action": "DISCARD",
+      "alleles": {
+        "-3": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_15_INF_comp_het_del3_ins3",
+    "mean_phred_score": 27.3682,
+    "min_phred_in_window": 15.25,
+    "signal_to_noise_ratio": 21.2879,
+    "peak_spacing_stdev": 1.9118,
+    "uncalled_secondary_peaks_ratio": 0.3589,
+    "deconvolution_r_squared": 0.9747,
+    "predicted_indel_efficiencies": {
+      "-6": 0.0081,
+      "-3": 0.5868,
+      "0": 0.0073,
+      "+3": 0.3742,
+      "+6": 0.0195
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "IN_FRAME_EDIT_ONLY",
+      "clone_action": "DISCARD",
+      "alleles": {
+        "-3": 0.6,
+        "3": 0.4
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_16_MOS_tri_allelic",
+    "mean_phred_score": 24.7818,
+    "min_phred_in_window": 13.25,
+    "signal_to_noise_ratio": 13.9342,
+    "peak_spacing_stdev": 1.9347,
+    "uncalled_secondary_peaks_ratio": 0.4386,
+    "deconvolution_r_squared": 0.9675,
+    "predicted_indel_efficiencies": {
+      "-3": 0.0066,
+      "-1": 0.3844,
+      "0": 0.204,
+      "+1": 0.3948,
+      "+4": 0.0075
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "POLYCLONAL_MOSAIC",
+      "clone_action": "DISCARD",
+      "alleles": {
+        "0": 0.2,
+        "1": 0.4,
+        "-1": 0.4
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_17_MOS_quad_allelic",
+    "mean_phred_score": 24.2364,
+    "min_phred_in_window": 12.25,
+    "signal_to_noise_ratio": 11.6824,
+    "peak_spacing_stdev": 1.7678,
+    "uncalled_secondary_peaks_ratio": 0.4388,
+    "deconvolution_r_squared": 0.9647,
+    "predicted_indel_efficiencies": {
+      "-5": 0.0101,
+      "-4": 0.0121,
+      "-2": 0.1912,
+      "-1": 0.2919,
+      "0": 0.1918,
+      "+1": 0.2984
+    },
+    "ground_truth": {
+      "qc_status": "PASS",
+      "failure_mode": "NONE",
+      "genotype_classification": "POLYCLONAL_MOSAIC",
+      "clone_action": "DISCARD",
+      "alleles": {
+        "0": 0.2,
+        "-1": 0.3,
+        "1": 0.3,
+        "-2": 0.2
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_18_FAIL_low_template",
+    "mean_phred_score": 17.4136,
+    "min_phred_in_window": 14.95,
+    "signal_to_noise_ratio": 6.4887,
+    "peak_spacing_stdev": 1.8088,
+    "uncalled_secondary_peaks_ratio": 0.34,
+    "deconvolution_r_squared": 0.7176,
+    "predicted_indel_efficiencies": {
+      "-6": 0.0234,
+      "-5": 0.0336,
+      "-4": 0.0212,
+      "-3": 0.051,
+      "-2": 0.0562,
+      "-1": 0.0054,
+      "0": 0.6139,
+      "+1": 0.037,
+      "+2": 0.0346,
+      "+3": 0.0913,
+      "+4": 0.0139,
+      "+5": 0.0186
+    },
+    "ground_truth": {
+      "qc_status": "FAIL_UNREADABLE",
+      "failure_mode": "LOW_TEMPLATE_CONCENTRATION",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "RE_SEQUENCE",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_19_FAIL_primer_dimer",
+    "mean_phred_score": 41.5682,
+    "min_phred_in_window": 40.3,
+    "signal_to_noise_ratio": 16.8718,
+    "peak_spacing_stdev": 5.1631,
+    "uncalled_secondary_peaks_ratio": 0.1045,
+    "deconvolution_r_squared": 0.9666,
+    "predicted_indel_efficiencies": {
+      "-1": 0.0209,
+      "0": 0.9438,
+      "+1": 0.0263,
+      "+2": 0.006
+    },
+    "ground_truth": {
+      "qc_status": "FAIL_UNREADABLE",
+      "failure_mode": "PRIMER_DIMER_SLIPPAGE",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "RE_SEQUENCE",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  },
+  {
+    "sample_id": "SYN_20_FAIL_dye_blob",
+    "mean_phred_score": 35.8364,
+    "min_phred_in_window": 9.85,
+    "signal_to_noise_ratio": 18.3716,
+    "peak_spacing_stdev": 1.9491,
+    "uncalled_secondary_peaks_ratio": 0.2089,
+    "deconvolution_r_squared": 0.3617,
+    "predicted_indel_efficiencies": {
+      "-3": 0.0829,
+      "-2": 0.0324,
+      "-1": 0.017,
+      "0": 0.7057,
+      "+1": 0.0257,
+      "+2": 0.0374,
+      "+3": 0.0925,
+      "+6": 0.005
+    },
+    "ground_truth": {
+      "qc_status": "WARN_MARGINAL_QUALITY",
+      "failure_mode": "EARLY_DYE_BLOB",
+      "genotype_classification": "UNEDITED_WILD_TYPE",
+      "clone_action": "RE_SEQUENCE",
+      "alleles": {
+        "0": 1.0
+      }
+    }
+  }
+]
